@@ -107,21 +107,8 @@ export function CapyCountdown({ onBack, playSound, muted }: Props) {
 
 function SleepRow({ daysLeft }: { daysLeft: number }) {
   const pillows = sleepPillowStates(daysLeft)
-  const rowRef = useRef<HTMLDivElement>(null)
-  const firstPlain = pillows.findIndex((slept) => !slept)
-
-  useEffect(() => {
-    const row = rowRef.current
-    if (!row) return
-    const index = firstPlain < 0 ? row.children.length - 1 : firstPlain === 0 ? 0 : firstPlain - 1
-    const pillow = row.children[index] as HTMLElement | undefined
-    if (!pillow) return
-    const left = pillow.getBoundingClientRect().left - row.getBoundingClientRect().left + row.scrollLeft
-    row.scrollLeft = Math.max(0, left - 8)
-  }, [firstPlain])
-
   return (
-    <div className="sleep-row" ref={rowRef}>
+    <div className="sleep-row">
       {pillows.map((slept, index) => (
         <div
           key={index}

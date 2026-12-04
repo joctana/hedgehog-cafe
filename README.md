@@ -195,9 +195,9 @@ Tilt steer uses the iPad motion sensors (Safari will ask for permission once). I
 
 ### Capy Countdown
 1. Open **Capy Countdown**. Lachlan is the player, and Carlos waits with him.
-2. Each pillow is one night before Monday 27 December 2027, including tonight. Swipe the row to see them all. A pillow with a moon and a star is a night that is already over.
-3. The big number says **Sleeps**. From Friday 4 December 2026 that is 388 nights, through Sunday 26 December 2027.
-4. Hours, minutes, and seconds count down to **6:00 pm on Monday 27 December 2027**, New Zealand time. The title says **Until you see Daddy**.
+2. Each pillow is one night before Sunday 27 December, including tonight. A pillow with a moon and a star is a night that is already over.
+3. The big number says **Sleeps**. From Friday 4 December that is 23 nights, through Saturday 26 December.
+4. Hours, minutes, and seconds count down to **6:00 pm on Sunday 27 December 2026**, New Zealand time. The title says **Until you see Daddy**.
 5. Tap Carlos. He says how many sleeps are left, like "2 more sleeps".
 6. When the countdown reaches zero, it is time to see Daddy. There is no way to lose.
 

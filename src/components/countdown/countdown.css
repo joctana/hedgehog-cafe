@@ -110,25 +110,21 @@
 }
 
 .sleep-row {
-  width: min(920px, 100%);
+  width: min(860px, 100%);
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: flex-end;
-  gap: 10px;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding: 2px 4px 14px;
-  scroll-snap-type: x proximity;
-  -webkit-overflow-scrolling: touch;
+  gap: 12px 8px;
+  flex-wrap: wrap;
 }
 
 .sleep-pillow {
   position: relative;
-  flex: 0 0 72px;
-  width: 72px;
-  height: 58px;
-  scroll-snap-align: start;
+  flex: 0 0 calc((100% - 56px) / 8);
+  width: auto;
+  min-width: 0;
+  max-width: 108px;
+  height: clamp(46px, 8vw, 72px);
   border-radius: 46% 46% 42% 42%;
   background:
     radial-gradient(circle at 50% 30%, #fff 0 28%, transparent 30%),
