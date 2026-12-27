@@ -1,7 +1,7 @@
-/** 6:00 pm on Sunday 27 December 2026, New Zealand daylight time (UTC+13). */
-export const DADDY_VISIT = new Date('2026-12-27T18:00:00+13:00')
+/** 11:00 pm on Wednesday 30 December 2026, New Zealand daylight time (UTC+13). */
+export const DADDY_VISIT = new Date('2026-12-30T23:00:00+13:00')
 
-export const DADDY_VISIT_LABEL = 'Sunday 27 December 2026 · 6:00 pm'
+export const DADDY_VISIT_LABEL = 'Wednesday 30 December 2026 · 11:00 pm'
 
 const NZ_TIME_ZONE = 'Pacific/Auckland'
 
@@ -34,8 +34,8 @@ export function padCount(value: number) {
   return String(value).padStart(2, '0')
 }
 
-/** 23 nights, Friday 4 December through Saturday 26 December 2026. Earlier nights add extra plain pillows. */
-export const SLEEP_ROW = 23
+/** Two nights, Monday 28 December and Tuesday 29 December 2026. Earlier nights add extra plain pillows. */
+export const SLEEP_ROW = 2
 
 /** Calendar day in New Zealand, as a UTC day number so daylight saving cannot skew the count. */
 function nzDayNumber(date: Date) {
@@ -50,8 +50,8 @@ function nzDayNumber(date: Date) {
 }
 
 /**
- * Nights still to come before Sunday 27 December 2026 in New Zealand.
- * Friday 4 December includes tonight through Saturday 26 December.
+ * Nights still to come before Wednesday 30 December 2026 in New Zealand.
+ * Monday 28 December includes tonight and Tuesday night.
  * The count drops at New Zealand midnight, once that night is over.
  */
 export function sleepsRemaining(now: Date, visit: Date) {
