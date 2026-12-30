@@ -113,7 +113,8 @@ button:focus-visible {
 .app-shell.towers-shell-host::before,
 .app-shell.day-shell-host::before,
 .app-shell.poop-shell-host::before,
-.app-shell.countdown-shell-host::before {
+.app-shell.countdown-shell-host::before,
+.app-shell.zoom-shell-host::before {
   opacity: 0;
 }
 
@@ -179,6 +180,10 @@ button:focus-visible {
 
 .app-shell.countdown-shell-host {
   background: #fda4af;
+}
+
+.app-shell.zoom-shell-host {
+  background: #7dd3fc;
 }
 
 .mode-select {
@@ -373,6 +378,14 @@ button:focus-visible {
   box-shadow: 0 16px 32px rgba(159, 18, 57, 0.35);
 }
 
+.mode-card.zoom {
+  background:
+    radial-gradient(circle at 30% 18%, rgba(255, 255, 255, 0.45), transparent 42%),
+    linear-gradient(180deg, #38bdf8, #15803d);
+  color: #fff;
+  box-shadow: 0 16px 32px rgba(21, 128, 61, 0.35);
+}
+
 .mode-emoji {
   font-size: clamp(3.2rem, 9vw, 5rem);
   line-height: 1;
@@ -526,6 +539,15 @@ button:focus-visible {
 }
 
 .mode-card.countdown .mode-blurb {
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.mode-card.zoom .mode-name {
+  color: #f0fdf4;
+  text-shadow: 0 2px 0 rgba(21, 128, 61, 0.35);
+}
+
+.mode-card.zoom .mode-blurb {
   color: rgba(255, 255, 255, 0.94);
 }
 

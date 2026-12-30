@@ -22,6 +22,7 @@ Pick a game on the home screen:
 - **Carlos's Day** — wake Carlos, dress him, shop, cook, eat, and tuck him in
 - **Carlos Poops** — help Carlos use the potty, wipe, shower, and get dressed
 - **Capy Countdown** — pillows show each sleep until you see Daddy, with hours, minutes, and seconds still counting
+- **Capy Zoom** — Carlos runs, jumps logs, and collects oranges
 
 There are no fail states, ads, or accounts. Capy Countdown counts the time until you see Daddy.
 
@@ -200,6 +201,13 @@ Tilt steer uses the iPad motion sensors (Safari will ask for permission once). I
 4. Hours, minutes, and seconds count down to **11:00 pm on Wednesday 30 December 2026**, New Zealand time. The title says **Until you see Daddy**.
 5. Tap Carlos. He says how many sleeps are left, like "2 more sleeps".
 6. When the countdown reaches zero, it is time to see Daddy. There is no way to lose.
+
+### Capy Zoom
+1. Open **Capy Zoom**. Carlos runs along the path by himself.
+2. Tap **Jump**, or tap the path, to hop over a log.
+3. Run through oranges to collect them. A missed orange stays behind.
+4. A log only gives a little bump. Carlos keeps running.
+5. At the flag, tap **Run again**. There is no way to lose.
 
 ## Tech
 
