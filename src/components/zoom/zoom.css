@@ -1,0 +1,204 @@
+.zoom-shell {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #14532d;
+  background: linear-gradient(180deg, #7dd3fc 0%, #bae6fd 46%, #86efac 100%);
+}
+
+.zoom-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 1rem;
+  padding-top: calc(0.6rem + env(safe-area-inset-top));
+  padding-right: calc(1rem + 64px);
+  flex-shrink: 0;
+}
+
+.zoom-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 2.6vw, 1.45rem);
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.zoom-title small {
+  display: block;
+  font-size: 0.68em;
+  font-weight: 650;
+}
+
+.zoom-chip {
+  min-width: 4.2rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: #fff;
+  font-weight: 800;
+  text-align: center;
+}
+
+.zoom-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  margin: 0 12px 12px;
+  border-radius: 28px;
+  overflow: hidden;
+  touch-action: none;
+  background: linear-gradient(180deg, #7dd3fc 0%, #e0f2fe 58%, #4ade80 58%, #22c55e 100%);
+  box-shadow: 0 12px 24px rgba(21, 128, 61, 0.18);
+}
+
+.zoom-hill {
+  position: absolute;
+  left: -80px;
+  right: -80px;
+  bottom: 22%;
+  height: 28%;
+  pointer-events: none;
+}
+
+.zoom-hill.far {
+  background:
+    radial-gradient(ellipse 180px 90px at 12% 100%, #86efac 70%, transparent 71%),
+    radial-gradient(ellipse 220px 110px at 48% 100%, #4ade80 70%, transparent 71%),
+    radial-gradient(ellipse 160px 80px at 82% 100%, #86efac 70%, transparent 71%);
+}
+
+.zoom-hill.near {
+  bottom: 18%;
+  height: 22%;
+  background:
+    radial-gradient(ellipse 150px 70px at 20% 100%, #16a34a 70%, transparent 71%),
+    radial-gradient(ellipse 190px 86px at 62% 100%, #15803d 70%, transparent 71%),
+    radial-gradient(ellipse 140px 64px at 92% 100%, #16a34a 70%, transparent 71%);
+}
+
+.zoom-ground {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 22%;
+  background: linear-gradient(180deg, #4ade80, #16a34a);
+  border-top: 8px solid #bbf7d0;
+}
+
+.zoom-orange,
+.zoom-flag {
+  position: absolute;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  transform: translateX(-50%);
+  pointer-events: none;
+  filter: drop-shadow(0 3px 0 rgba(0, 0, 0, 0.12));
+}
+
+.zoom-log {
+  position: absolute;
+  width: 54px;
+  height: 28px;
+  margin-left: -27px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #d6a36a, #92400e);
+  box-shadow: 0 4px 0 #78350f;
+  pointer-events: none;
+}
+
+.zoom-runner {
+  position: absolute;
+  transform: translateX(-40%);
+  pointer-events: none;
+}
+
+.zoom-runner.bump {
+  animation: zoom-bump 0.35s ease;
+}
+
+.zoom-capy.jumping {
+  transform: rotate(-8deg);
+}
+
+.zoom-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.zoom-jump {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  min-width: 112px;
+  min-height: 72px;
+  border: 0;
+  border-radius: 24px;
+  background: #f97316;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+  box-shadow: 0 8px 0 #c2410c;
+}
+
+.zoom-finish {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 22px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 10px 0 rgba(21, 128, 61, 0.16);
+  text-align: center;
+}
+
+.zoom-finish p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.zoom-finish strong {
+  font-size: 1.4rem;
+}
+
+.zoom-again {
+  min-height: 56px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 18px;
+  background: #16a34a;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+@keyframes zoom-bump {
+  0%,
+  100% {
+    transform: translateX(-40%) rotate(0);
+  }
+  40% {
+    transform: translateX(-40%) rotate(-12deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zoom-runner.bump,
+  .zoom-capy.jumping {
+    animation: none;
+    transform: translateX(-40%);
+  }
+}
