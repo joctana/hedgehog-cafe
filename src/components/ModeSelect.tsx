@@ -17,7 +17,7 @@ interface ModeSelectProps {
   onPickDay: () => void
   onPickPoop: () => void
   onPickCountdown: () => void
-  onPickZoom: () => void
+  onPickSonic: () => void
 }
 
 type GameCard = {
@@ -47,7 +47,7 @@ export function ModeSelect({
   onPickDay,
   onPickPoop,
   onPickCountdown,
-  onPickZoom,
+  onPickSonic,
 }: ModeSelectProps) {
   // Oldest first; add new games at the end. The picker shows them newest first.
   const games: GameCard[] = [
@@ -142,11 +142,11 @@ export function ModeSelect({
       onPick: onPickCountdown,
     },
     {
-      className: 'zoom',
-      emoji: '🍊',
-      name: 'Capy Zoom',
-      blurb: 'Run, jump, and collect oranges',
-      onPick: onPickZoom,
+      className: 'sonic',
+      emoji: '💙',
+      name: 'Sonic',
+      blurb: 'Pick Sonic, Tails, or Knuckles',
+      onPick: onPickSonic,
     },
   ]
 
