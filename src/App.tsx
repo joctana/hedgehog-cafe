@@ -13,7 +13,7 @@ import { CapyTowers } from './components/towers/CapyTowers'
 import { CarlosDay } from './components/day/CarlosDay'
 import { CarlosPoops } from './components/poop/CarlosPoops'
 import { CapyCountdown } from './components/countdown/CapyCountdown'
-import { CapyZoom } from './components/zoom/CapyZoom'
+import { SonicRun } from './components/sonic/SonicRun'
 import { CapyFishing } from './components/fishing/CapyFishing'
 import { CapySpider } from './components/spider/CapySpider'
 import { CapybaraGym } from './components/gym/CapybaraGym'
@@ -45,7 +45,7 @@ type AppMode =
   | 'day'
   | 'poop'
   | 'countdown'
-  | 'zoom'
+  | 'sonic'
 
 export default function App() {
   const care = useHedgehogCare()
@@ -71,7 +71,7 @@ export default function App() {
 
   return (
     <div
-      className={`app-shell ${mode === 'transformers' ? 'tf-shell' : ''} ${mode === 'flight' ? 'flight-shell' : ''} ${mode === 'f1' ? 'f1-shell-host' : ''} ${mode === 'bluey' ? 'bluey-shell-host' : ''} ${mode === 'capy' ? 'capy-shell-host' : ''} ${mode === 'diver' ? 'diver-shell-host' : ''} ${mode === 'chess' ? 'chess-shell-host' : ''} ${mode === 'gym' ? 'gym-shell-host' : ''} ${mode === 'capycafe' ? 'capycafe-shell-host' : ''} ${mode === 'fishing' ? 'fishing-shell-host' : ''} ${mode === 'spider' ? 'spider-shell-host' : ''} ${mode === 'cop' ? 'cop-shell-host' : ''} ${mode === 'soldier' ? 'soldier-shell-host' : ''} ${mode === 'towers' ? 'towers-shell-host' : ''} ${mode === 'day' ? 'day-shell-host' : ''} ${mode === 'poop' ? 'poop-shell-host' : ''} ${mode === 'countdown' ? 'countdown-shell-host' : ''} ${mode === 'zoom' ? 'zoom-shell-host' : ''}`}
+      className={`app-shell ${mode === 'transformers' ? 'tf-shell' : ''} ${mode === 'flight' ? 'flight-shell' : ''} ${mode === 'f1' ? 'f1-shell-host' : ''} ${mode === 'bluey' ? 'bluey-shell-host' : ''} ${mode === 'capy' ? 'capy-shell-host' : ''} ${mode === 'diver' ? 'diver-shell-host' : ''} ${mode === 'chess' ? 'chess-shell-host' : ''} ${mode === 'gym' ? 'gym-shell-host' : ''} ${mode === 'capycafe' ? 'capycafe-shell-host' : ''} ${mode === 'fishing' ? 'fishing-shell-host' : ''} ${mode === 'spider' ? 'spider-shell-host' : ''} ${mode === 'cop' ? 'cop-shell-host' : ''} ${mode === 'soldier' ? 'soldier-shell-host' : ''} ${mode === 'towers' ? 'towers-shell-host' : ''} ${mode === 'day' ? 'day-shell-host' : ''} ${mode === 'poop' ? 'poop-shell-host' : ''} ${mode === 'countdown' ? 'countdown-shell-host' : ''} ${mode === 'sonic' ? 'sonic-shell-host' : ''}`}
     >
       <div className="top-bar">
         <button
@@ -158,9 +158,9 @@ export default function App() {
             play('happy')
             setMode('countdown')
           }}
-          onPickZoom={() => {
+          onPickSonic={() => {
             play('whoosh')
-            setMode('zoom')
+            setMode('sonic')
           }}
         />
       )}
@@ -378,8 +378,8 @@ export default function App() {
         />
       )}
 
-      {mode === 'zoom' && (
-        <CapyZoom
+      {mode === 'sonic' && (
+        <SonicRun
           onBack={() => {
             play('tap')
             goHome()

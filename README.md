@@ -22,7 +22,7 @@ Pick a game on the home screen:
 - **Carlos's Day** — wake Carlos, dress him, shop, cook, eat, and tuck him in
 - **Carlos Poops** — help Carlos use the potty, wipe, shower, and get dressed
 - **Capy Countdown** — pillows show each sleep until you see Daddy, with hours, minutes, and seconds still counting
-- **Capy Zoom** — Carlos runs, jumps logs, and collects oranges
+- **Sonic** — pick Sonic, Tails, or Knuckles, then run, jump, and collect rings
 
 There are no fail states, ads, or accounts. Capy Countdown counts the time until you see Daddy.
 
@@ -202,12 +202,13 @@ Tilt steer uses the iPad motion sensors (Safari will ask for permission once). I
 5. Tap Carlos. He says how many sleeps are left, like "2 more sleeps".
 6. When the countdown reaches zero, it is time to see Daddy. There is no way to lose.
 
-### Capy Zoom
-1. Open **Capy Zoom**. Carlos runs along the path by himself.
-2. Tap **Jump**, or tap the path, to hop over a log.
-3. Run through oranges to collect them. A missed orange stays behind.
-4. A log only gives a little bump. Carlos keeps running.
-5. At the flag, tap **Run again**. There is no way to lose.
+### Sonic
+1. Open **Sonic**.
+2. Tap **Sonic**, **Tails**, or **Knuckles**.
+3. They run along the path by themselves. Tap **Jump**, or tap the path, to hop over a log.
+4. Run through rings to collect them. A missed ring stays behind.
+5. A log only gives a little bump. They keep running.
+6. At the flag, tap **Run again** or **Pick someone else**. There is no way to lose.
 
 ## Tech
 
